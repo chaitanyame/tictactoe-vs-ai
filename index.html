@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe vs AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+    <button id="sound-toggle" class="icon-btn" title="Toggle sound">🔊</button>
+
+    <!-- Start Screen -->
+    <div id="screen-start" class="screen active">
+      <h1>Tic-Tac-Toe</h1>
+      <p class="subtitle">Play against AI</p>
+      <div class="form-group">
+        <label for="player-name">Your Name</label>
+        <input type="text" id="player-name" placeholder="Enter your name" maxlength="20" autocomplete="off">
+      </div>
+      <div class="form-group">
+        <label>Difficulty</label>
+        <div class="radio-group">
+          <label class="radio-label"><input type="radio" name="difficulty" value="easy"> Easy</label>
+          <label class="radio-label"><input type="radio" name="difficulty" value="medium" checked> Medium</label>
+          <label class="radio-label"><input type="radio" name="difficulty" value="hard"> Hard</label>
+        </div>
+      </div>
+      <button id="btn-start" class="btn btn-primary" disabled>Start Game</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="screen-game" class="screen">
+      <h1>Tic-Tac-Toe</h1>
+      <div class="scoreboard">
+        <div class="score-item"><span id="score-player-label">You</span><span id="score-player" class="score">0</span></div>
+        <div class="score-item"><span>Draw</span><span id="score-draw" class="score">0</span></div>
+        <div class="score-item"><span>AI</span><span id="score-ai" class="score">0</span></div>
+      </div>
+      <div id="status" class="status">Your turn</div>
+      <div id="board" class="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+      <div class="game-actions">
+        <button id="btn-undo" class="btn btn-secondary">↩ Undo</button>
+        <button id="btn-new-game" class="btn btn-secondary">New Game</button>
+        <button id="btn-replay" class="btn btn-secondary">▶ Replay</button>
+      </div>
+    </div>
+
+    <!-- Replay Screen -->
+    <div id="screen-replay" class="screen">
+      <h1>Replay</h1>
+      <div id="replay-counter" class="status">Move 0 of 0</div>
+      <div id="replay-board" class="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+      <div class="game-actions">
+        <button id="btn-replay-prev" class="btn btn-secondary">◀ Prev</button>
+        <button id="btn-replay-auto" class="btn btn-secondary">▶ Auto Play</button>
+        <button id="btn-replay-next" class="btn btn-secondary">Next ▶</button>
+      </div>
+      <button id="btn-replay-exit" class="btn btn-primary">Exit Replay</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
